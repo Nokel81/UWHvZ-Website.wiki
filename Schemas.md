@@ -1,6 +1,8 @@
 # Schemas
 
-**Notes:** Date objects are transmitted as ISO8601 format with timezone
+**Notes:** 
+* `Date` objects are transmitted as ISO8601 format with timezone
+* `ObjectId` is a 24 character long alphanumeric string
 
 ## Game
 ```js
