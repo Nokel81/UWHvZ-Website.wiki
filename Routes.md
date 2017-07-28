@@ -4,6 +4,7 @@
 ### /v1/api/game/all
 #### GET:
 **Query:**
+
 **Result Format**:
 ```json
 [
