@@ -14,6 +14,34 @@
 [Game]
 ```
 ### /v1/api/game/lists
+#### GET:
+**Permissions**:
+* If logged in and you are a Moderator, Zombie, Spectator, or SuperUser then more information will be returned (`O`)
+
+**Query:**
+* `userId`: `ObjectId`
+* `gameId`: `gameId`
+
+**Result**: Information about the players and the player counts for the current or next game
+
+**Result Format**:
+```js
+{
+    gameMods: [{
+        playerName: String, //R
+        email: String, //RO
+    }],
+    gamePlayers: [{
+        playerName: String, //R
+        score: Integer|'Hidden', //R,
+        team: 'Human'|'Zombie'|'Spectator', //R ('Zombie' is O)
+    }],
+    zombieCount: Integer, //R
+    stunCount: Integer //R
+}
+```
+### /v1/api/game/lists/mods
+#### GET:
 ### /v1/api/game/next
 ### /v1/api/game/players
 ### /v1/api/game/signups
