@@ -1,9 +1,9 @@
 # Version 1
 
-* game
-* graphs
-* map
-* message
-* report
-* supply
-* user
+## /v1/api/game
+## /v1/api/graphs
+## /v1/api/map
+## /v1/api/message
+## /v1/api/report
+## /v1/api/supply
+## /v1/api/user
