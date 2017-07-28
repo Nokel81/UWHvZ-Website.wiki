@@ -16,7 +16,8 @@
 ### /v1/api/game/lists
 #### GET:
 **Permissions**:
-* If UserId is a Moderator, Zombie, Spectator, or SuperUser then more information will be returned (`O`)
+* `userId` is a Moderator, Zombie, Spectator, or SuperUser then `O` will be returned
+* `userId` is not null|undefined then `P` will be returned
 
 **Query:**
 * `userId`: `ObjectId`
@@ -34,7 +35,7 @@
     gamePlayers: [{
         playerName: String, //R
         score: Integer|'Hidden', //R,
-        team: 'Human'|'Zombie'|'Spectator', //R ('Zombie' is O)
+        team: 'Human'|'Zombie'|'Spectator', //R ('Zombie' is P)
     }],
     zombieCount: Integer, //R
     stunCount: Integer //R
