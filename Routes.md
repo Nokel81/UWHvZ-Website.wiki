@@ -16,7 +16,7 @@
 ### /v1/api/game/lists
 #### GET:
 **Permissions**:
-* If logged in and you are a Moderator, Zombie, Spectator, or SuperUser then more information will be returned (`O`)
+* If UserId is a Moderator, Zombie, Spectator, or SuperUser then more information will be returned (`O`)
 
 **Query:**
 * `userId`: `ObjectId`
@@ -42,6 +42,22 @@
 ```
 ### /v1/api/game/lists/mods
 #### GET:
+**Permissions**:
+* `userId` is a Moderator for `gameId`
+
+**Query:**
+* `userId`: `ObjectId`
+* `gameId`: `gameId`
+
+**Result**: A list of all users of that game and their respective `playerCode`s
+
+**Result Format**:
+```js
+[{
+    playerName: String, //R
+    playerCode: String, //R
+}]
+```
 ### /v1/api/game/next
 ### /v1/api/game/players
 ### /v1/api/game/signups
