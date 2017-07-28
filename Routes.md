@@ -11,27 +11,7 @@
 
 **Result Format**:
 ```js
-[
-    {
-        name: String,
-        description: String,
-        signUpDates: [ISODateString],
-        signUpLocations: [String],
-        startDate: ISODateString,
-        endDate: ISODateString,
-        moderators: [ObjectId],
-        zombies: [ObjectId],
-        humans: [ObjectId],
-        spectators: [ObjectId],
-        originalZombies: [ObjectId],
-        suppliedValue: Integer,
-        railPassValue: Integer,
-        minorPassValue: Integer,
-        majorPassValue: Integer,
-        officerValue: Integer,
-        isStarted: Boolean
-    }
-]
+[Game]
 ```
 ### /v1/api/game/lists
 ### /v1/api/game/next
