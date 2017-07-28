@@ -2,6 +2,7 @@
 
 ## /v1/api/game
 ### /v1/api/game/all
+#### GET
 ### /v1/api/game/lists
 ### /v1/api/game/next
 ### /v1/api/game/players
