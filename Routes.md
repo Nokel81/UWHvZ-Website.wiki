@@ -2,7 +2,15 @@
 
 ## /v1/api/game
 ### /v1/api/game/all
-#### GET
+#### GET:
+**Query:**
+**Result Format**:
+```json
+[
+    {
+    }
+]
+```
 ### /v1/api/game/lists
 ### /v1/api/game/next
 ### /v1/api/game/players
